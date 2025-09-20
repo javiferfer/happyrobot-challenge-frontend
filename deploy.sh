@@ -12,11 +12,11 @@
 
 # Welcome message
 echo ""
-echo "*======================================================*"
-echo "|                                                      |"
-echo "|     WELCOME TO PLIFT-FRONTEND DEPLOYER IN GCP    |"
-echo "|                                                      |"
-echo "*======================================================*"
+echo "*============================================*"
+echo "|                                            |"
+echo "|     WELCOME TO FRONTEND DEPLOYER IN GCP    |"
+echo "|                                            |"
+echo "*============================================*"
 echo ""
 
 # Prompt for the Environment ID and validate that it's a valid option
