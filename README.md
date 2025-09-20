@@ -41,3 +41,17 @@ Then, run the following command:
 python -m streamlit run app.py  --server.address=127.0.0.1 --server.enableCORS=false
 ```
 (The app.py file contains the main code that will be executed when the specified command is run.)
+
+## Deploy
+
+If facing issues when deploying, run the following commands.
+
+Firstly, authenticate with your user:
+```bash
+gcloud auth login
+```
+
+Secondly, check the project ID:
+```bash
+gcloud project list
+```

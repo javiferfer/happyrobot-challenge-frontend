@@ -29,24 +29,22 @@ if [[ "$ENV" != "dev" && "$ENV" != "pro" ]]
     exit 1
 elif [[ "$ENV" == "dev" ]]
   then
-    APP_NAME="plift-frontend-dev"
-    SERVICE_ACCOUNT="plift-frontend-dev@ymedia-data-analytics.iam.gserviceaccount.com"
-    APP_SETTINGS=./app-settings/app-dev-gcp.yaml
+    APP_NAME="happyrobot-challenge-frontend-dev"
+    SERVICE_ACCOUNT="cloud-run-deployer@happyrobot-472619.iam.gserviceaccount.com"
+    APP_SETTINGS=./app_settings/app_dev_gcp.yaml
 else
-  APP_NAME="plift-frontend-pro"
-  SERVICE_ACCOUNT="plift-frontend-pro@ymedia-data-analytics.iam.gserviceaccount.com"
-  APP_SETTINGS=./app-settings/app-pro-gcp.yaml
-
+  APP_NAME="happyrobot-challenge-frontend-pro"
+  SERVICE_ACCOUNT="cloud-run-deployer@happyrobot-472619.iam.gserviceaccount.com"
+  APP_SETTINGS=./app_settings/app_pro_gcp.yaml
 fi
 
 # set common variables
-REGION="europe-west1"
-PROJECT_ID="ymedia-data-analytics"
-ARTIFACT_REGISTRY="europe-west1-docker.pkg.dev/ymedia-data-analytics/cloud-run-source-deploy"
-
+REGION="europe-southwest1"
+PROJECT_ID="happyrobot-472619"
+ARTIFACT_REGISTRY="europe-southwest1-docker.pkg.dev/happyrobot-472619/happyrobot"
 
 echo "Configuring Docker for Artifact Registry..."
-gcloud auth configure-docker europe-west1-docker.pkg.dev
+gcloud auth configure-docker europe-southwest1-docker.pkg.dev
 
 echo "Setting project..."
 gcloud config set project $PROJECT_ID
